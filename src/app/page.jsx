@@ -1,4 +1,5 @@
 import Navbar from '@/components/Navbar';
+import SiteChrome from '@/components/SiteChrome';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Skills from '@/components/Skills';
@@ -11,8 +12,9 @@ import Footer from '@/components/Footer';
 export default function Home() {
     return (
         <>
+            <SiteChrome />
             <Navbar />
-            <main>
+            <main id="top">
                 <Hero />
                 <About />
                 <Skills />

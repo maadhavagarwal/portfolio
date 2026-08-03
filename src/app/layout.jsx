@@ -1,23 +1,20 @@
 import "./globals.css";
 
 export const metadata = {
-    title: "Maadhav Agarwal | Full Stack & ML Engineer",
+    title: "Maadhav Agarwal — Full Stack & ML Engineer",
     description:
-        "Portfolio of Maadhav Manish Agarwal – Full Stack Developer (MERN), ML Engineer, and Computer Engineering student at NMIMS. Explore projects, skills, and experience.",
-    keywords: [
-        "Maadhav Agarwal",
-        "Full Stack Developer",
-        "MERN Stack",
-        "Machine Learning",
-        "NMIMS",
-        "Portfolio",
-    ],
+        "Portfolio of Maadhav Manish Agarwal — Full Stack Developer (MERN) and ML Engineer, Computer Engineering student at NMIMS, Mumbai.",
+    keywords: ["Maadhav Agarwal", "Full Stack Developer", "MERN Stack", "Machine Learning", "NMIMS", "Portfolio"],
     authors: [{ name: "Maadhav Agarwal" }],
     openGraph: {
-        title: "Maadhav Agarwal | Full Stack & ML Engineer",
-        description: "Building dynamic web applications and intelligent systems",
+        title: "Maadhav Agarwal — Full Stack & ML Engineer",
+        description: "Building reliable software and intelligent systems.",
         type: "website",
     },
+};
+
+export const viewport = {
+    themeColor: "#0a0b0d",
 };
 
 export default function RootLayout({ children }) {
